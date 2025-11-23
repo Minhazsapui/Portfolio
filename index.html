@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Minhazuddin Sapui | Web Developer</title>
+
+  <!-- FontAwesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="portfolio.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <div class="navbar">
+    <div>Minhazuddin Sapui</div>
+    <div>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Hello, My Name Is<br><span style="color:#ff004f;">Minhazuddin Sapui</span></h1>
+      <p>I am a Laravel Developer with experience in building dynamic, secure, and scalable web applications</p>
+      <button id="hero-contact-btn">Contact Me</button>
+    </div>
+    <img src="pic1.jpg" alt="Image" />
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="about-content">
+      <img src="pic1.jpg" alt="minhazsapui" loading="lazy" />
+      <div class="about-text">
+        <p>I’m Minhazuddin Sapui, a Laravel web developer...</p>
+
+        <div class="skills">
+          <span class="skill-tag">HTML</span>
+          <span class="skill-tag">CSS</span>
+          <span class="skill-tag">JavaScript</span>
+          <span class="skill-tag">PHP</span>
+          <span class="skill-tag">MySQL</span>
+          <span class="skill-tag">Tailwind CSS</span>
+          <span class="skill-tag">Laravel</span>
+          <span class="skill-tag">React</span>
+        </div>
+
+        <button class="download-btn">
+          <a href="REsume-4.pdf" target="_blank">Download CV</a>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <h2 class="section-title">What Can I Do</h2>
+    <div class="services">
+      <div class="service-box"><i class="fa-solid fa-pen-nib"></i><h4>Creative Design</h4><p>Eye-catching UI.</p></div>
+      <div class="service-box"><i class="fa-solid fa-code"></i><h4>Clean Code</h4><p>Reusable and optimized.</p></div>
+      <div class="service-box"><i class="fa-solid fa-desktop"></i><h4>UI/UX</h4><p>Responsive web design.</p></div>
+      <div class="service-box"><i class="fa-solid fa-shield-halved"></i><h4>Secure Backend</h4><p>Safe PHP/MySQL code.</p></div>
+      <div class="service-box"><i class="fa-solid fa-bolt"></i><h4>Fast Support</h4><p>Quick updates.</p></div>
+      <div class="service-box"><i class="fa-solid fa-lightbulb"></i><h4>Branding</h4><p>Modern brand identity.</p></div>
+      <div class="service-box">
+        <i class="fa-brands fa-laravel"></i>
+        <h4>Laravel Framework</h4>
+        <p>Building secure and scalable web applications.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section id="portfolio">
+    <h2 class="section-title">My Portfolio</h2>
+    <div class="portfolio">
+
+      <div class="portfolio-item">
+        <h4>Paste App</h4>
+        <p>Study material management...</p>
+        <a href="https://paste-app-pi-pink.vercel.app/" target="_blank">View Project</a>
+
+        <button class="more-btn" onclick="toggleDetails('p2')">More</button>
+        <ul id="p2" class="details">
+          <li>React-Redux app for managing notes</li>
+          <li>Create, update, and delete study notes</li>
+          <li>Responsive interface with clean UI</li>
+          <li>MongoDB backend for secure storage</li>
+        </ul>
+      </div>
+
+      <div class="portfolio-item">
+        <h4>Anemia Detection Model</h4>
+        <p>Detect Anemia...</p>
+        <button class="more-btn" onclick="toggleDetails('p3')">More</button>
+        <ul id="p3" class="details">
+          <li>MATLAB model for anemia detection</li>
+          <li>Detects anemia from eye images</li>
+          <li>User uploads conjunctiva image</li>
+          <li>Accurate prediction via image analysis</li>
+        </ul>
+      </div>
+
+      <div class="portfolio-item">
+        <h4>Brain Tumor Detection Model</h4>
+        <p>Brain Tumor Detection...</p>
+        <button class="more-btn" onclick="toggleDetails('p4')">More</button>
+        <ul id="p4" class="details">
+          <li>Deep learning tumor classification</li>
+          <li>ResNet-50 for MRI detection</li>
+          <li>ResUNet for tumor segmentation</li>
+          <li>High accuracy and clear output</li>
+        </ul>
+      </div>
+
+      <div class="portfolio-item">
+        <h4>Quiz App</h4>
+        <p>Quiz system...</p>
+        <button class="more-btn" onclick="toggleDetails('p5')">More</button>
+        <ul id="p5" class="details">
+          <li>Category-based quiz system</li>
+          <li>Email verification included</li>
+          <li>Download certificate after quiz</li>
+          <li>Forgot password functionality</li>
+        </ul>
+      </div>
+
+      <div class="portfolio-item">
+        <h4>Chatbot</h4>
+        <p>AI Chatbot...</p>
+        <button class="more-btn" onclick="toggleDetails('p6')">More</button>
+        <ul id="p6" class="details">
+          <li>Built using Gemini AI</li>
+          <li>Accurate and intelligent responses</li>
+          <li>Smooth conversational experience</li>
+          <li>Real-time AI processing</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="cta">
+    <h2>Let’s work together on your next project</h2>
+    <div id="contact-info" style="margin-top:20px; color:#ccc; font-size:1.1rem; display:none;"></div>
+    <button id="contact-btn">Contact</button>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    &copy; 2025 Minhazuddin Sapui. Built with ❤️ <br><br>
+    <a href="https://github.com/Minhazsapui" target="_blank"><i class="fab fa-github"></i></a>
+    <a href="https://www.linkedin.com/in/minhaz-sapui-6a510122a/" target="_blank"><i class="fab fa-linkedin"></i></a>
+  </footer>
+
+  <!-- Custom JS -->
+  <script src="portfolio.js"></script>
+
+</body>
+</html>
